@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    gap: 0;
+}
+body{
+    background-color: navajowhite;
+
+}
+#container{
+    width: 300px;
+    height: 400px;
+    border: solid 2px black;
+    text-align: center;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQXynkZSx61iAeoBWAK8TgcmkuYamP3Hk-Ug&s);
+    background-size: 100% 100%;
+    margin: 100px auto;
+
+
+    /*transição suave*/
+    transition: all 700ms ease-in-out;
+}
+
+#container:hover{
+    border-radius: 40px ;
+    background-image: url(https://www.guiadasemana.com.br/contentFiles/image/opt_w1024h1024/2019/07/FEA/64082_shutterstock-773610940-fuji.jpg);
+    transform: scale(1.2);
+    transform: translate(100px, -100px)
+}
+h1{
+    text-align: center;
+    font-size: 65px;
+    color : black
+}
+.vitrine{
+    border: solid 2px black;
+    display: flex;
+    gap: 20px;
+
+}
+.cards{
+     width: 300px;
+    height: 300px;
+    border: solid 2px black;
+    text-align: center;
+    background-size: 100% 100%;
+    margin: 100px auto;
+    font-size: 25px
+}
+#card1{
+    background-image: url(https://images.icon-icons.com/97/PNG/256/mexico_flags_flag_17036.png);
+    background-size: 100% 95%;
+    transition: all 700ms ease-in-out;
+
+}
+#card2{
+    background-image: url(https://images.icon-icons.com/97/PNG/256/france_flags_flag_16999.png);
+    background-size: 100% 95%;
+    transition: all 700ms ease-in-out;
+    
+}
+#card3{
+    background-image: url(https://images.icon-icons.com/97/PNG/256/italy_flags_flag_17018.png);
+    background-size: 100% 95%;
+    transition: all 700ms ease-in-out;
+}
+#card4{
+    background-image: url(https://images.icon-icons.com/97/PNG/256/brazil_flags_flag_16979.png);
+    background-size: 100% 95%;
+    transition: all 700ms ease-in-out;
+}
+#card5{
+    background-image: url(https://images.icon-icons.com/97/PNG/256/netherlands_flags_flag_17041.png);
+    background-size: 100% 95%;
+    transition: all 700ms ease-in-out;
+}
+#card1:hover{
+border-radius: 40px ;
+    background-image: url(https://images.unsplash.com/photo-1568402102990-bc541580b59f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687);
+    transform: scale(1.0);
+    background-size: 100%, 100%;
+}
+#card2:hover{
+border-radius: 40px ;
+    background-image: url(https://images.unsplash.com/photo-1502602898657-3e91760cbb34?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1173);
+    transform: scale(1.0);
+    background-size: 100%, 100%;
+
+}
+#card3:hover{
+border-radius: 40px ;
+    background-image: url(https://images.unsplash.com/photo-1516483638261-f4dbaf036963?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=686);
+    transform: scale(1.0);
+    background-size: 100%, 100%;
+}
+#card4:hover{
+border-radius: 40px ;
+    background-image: url(https://images.unsplash.com/photo-1483729558449-99ef09a8c325?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170);
+    transform: scale(1.0);
+    background-size: 100%, 100%;
+}
+#card5:hover{
+border-radius: 40px ;
+    background-image: url(https://plus.unsplash.com/premium_photo-1661964194420-d1237f0b7bd8?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170);
+    transform: scale(1.0);
+    background-size: 100%, 100%;
+}
